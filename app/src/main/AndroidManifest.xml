@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_logo_home_services"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_logo_home_services"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HomeServices">
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.HomeServices">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.CustomerHomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.CategoriesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ServiceListActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.ProviderDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.BookingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.BookingDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.MyBookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.CustomerProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.ProviderDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ProviderBookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ProviderProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ManageUsersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.ManageCategoriesActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

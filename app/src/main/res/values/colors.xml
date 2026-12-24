@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme Colors -->
+    <color name="navy_primary">#0F172A</color>
+    <color name="navy_primary_dark">#020617</color>
+    <color name="navy_light">#1E293B</color>
+    <color name="navy_surface">#334155</color>
+
+    <!-- Secondary Accent Colors -->
+    <color name="turquoise">#06B6D4</color>
+    <color name="turquoise_dark">#0891B2</color>
+    <color name="turquoise_light">#E0F2FE</color>
+    <color name="turquoise_container">#CFFAFE</color>
+
+    <!-- Neutral & Background Colors -->
+    <color name="bg_light">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status Colors & Backgrounds -->
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+
+    <color name="status_accepted">#2563EB</color>
+    <color name="status_accepted_bg">#DBEAFE</color>
+
+    <color name="status_in_progress">#7C3AED</color>
+    <color name="status_in_progress_bg">#EDE9FE</color>
+
+    <color name="status_completed">#059669</color>
+    <color name="status_completed_bg">#D1FAE5</color>
+
+    <color name="status_cancelled">#DC2626</color>
+    <color name="status_cancelled_bg">#FEE2E2</color>
+
+    <!-- Rating & Highlights -->
+    <color name="rating_star">#F59E0B</color>
+    <color name="divider_color">#E2E8F0</color>
+    <color name="input_bg">#F1F5F9</color>
+    <color name="input_stroke">#CBD5E1</color>
+    <color name="red_danger">#EF4444</color>
+</resources>
